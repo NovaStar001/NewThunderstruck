@@ -1,3 +1,5 @@
+/* Global Styles */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -8,14 +10,7 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   color: #333;
-  background-color: #f0f0f0;
-}
-
-header {
-  background-color: #333;
-  color: #fff;
-  padding: 20px;
-  text-align: center;
+  background-color: #f7f7f7; /* Light gray background */
 }
 
 main {
@@ -23,28 +18,119 @@ main {
   flex-direction: column;
   align-items: center;
   padding: 40px;
+  max-width: 800px; /* Set a maximum width for the main content area */
+  margin: 0 auto; /* Center the content horizontally */
 }
 
 section {
-  border-bottom: 1px solid #ddd;
+  background-color: #fff; /* White section backgrounds */
+  border-bottom: 1px solid #ddd; /* Light gray bottom borders */
   padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03); /* Add a slight shadow effect */
 }
 
-.hero {
-  background-image: linear-gradient(to bottom, #333, #666);
+header {
+  background-color: #333; /* Dark blue header background */
+  color: #fff; /* White text color */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #333; /* Thick dark blue bottom border */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav a {
   color: #fff;
-  padding: 20px;
+  text-decoration: none;
 }
 
-.latest-news,
-.call-to-action {
-  background-color: #f0f0f0;
-  padding: 20px;
+nav a:hover {
+  color: #ccc; /* Light gray hover color */
 }
 
 footer {
+  background-color: #333; /* Dark blue footer background */
+  color: #fff; /* White text color */
+  padding: 10px;
+  text-align: center;
+  border-top: 4px solid #333; /* Thick dark blue top border */
+}
+
+/* Hero Section Styles */
+
+.hero {
+  background-image: linear-gradient(to bottom, #333, #666); /* Dark blue to dark gray gradient */
+  color: #fff; /* White text color */
+  padding: 20px;
+  border-bottom: 4px solid #333; /* Thick dark blue bottom border */
+}
+
+.hero h1 {
+  font-size: 36px; /* Large font size for the hero title */
+  margin-top: 0; /* Remove top margin */
+}
+
+.hero p {
+  font-size: 18px; /* Medium font size for the hero text */
+}
+
+/* Latest News/Updates Section Styles */
+
+.latest-news {
+  background-color: #f7f7f7; /* Light gray background */
+  padding: 20px;
+}
+
+.latest-news ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.latest-news li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.latest-news a {
+  color: #337ab7; /* Blue text color */
+  text-decoration: none;
+}
+
+.latest-news a:hover {
+  color: #23527c; /* Dark blue hover color */
+}
+
+/* Call to Action Section Styles */
+
+.call-to-action {
+  background-color: #337ab7; /* Blue background */
+  padding: 20px;
+  border-bottom: 4px solid #337ab7; /* Thick blue bottom border */
+}
+
+.call-to-action h2 {
+  font-size: 24px; /* Large font size for the call to action title */
+  margin-top: 0; /* Remove top margin */
+}
+
+.call-to-action button {
   background-color: #333;
   color: #fff;
   padding: 10px;
-  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.call-to-action button:hover {
+  background-color: #666; /* Dark gray hover background */
 }
